@@ -10,7 +10,7 @@ Exploring the future of enterprise architecture for financial services through A
 
 ![Enterprise Agentic AI Architecture](assets/diagrams/enterprise-agentic-ai-architecture.jpeg)
 
-## Executive Overview
+## Overview
 
 Enterprise Agentic AI for Financial Services is a reference architecture and progressive implementation project exploring how autonomous AI agents can operate safely within regulated financial environments.
 
