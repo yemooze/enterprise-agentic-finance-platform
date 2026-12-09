@@ -3,13 +3,13 @@
 **Product:** Enterprise Agentic AI for Financial Services  
 **Workstream:** 02 Enterprise Architecture | **Phase:** 0 — Design  
 **Version:** 0.2 | **Status:** Proposed reference architecture — not implemented or production-certified  
-**Owner:** Yemisi Alabi
+**Owner:** Yemisi O. Alabi, MSc, PMP
 
 **Inputs:** [Product strategy](../../01-product-management/Strategy/product-strategy.md) · [Lean PRD — Agent-Assisted Payment Routing](../../01-product-management/Requirements/lean-prd-agent-assisted-payments.md)
 
 **Part 1 of 2 — System context and logical design (sections 1–9).** This document specifies what the system components do, how they interact, and how they enforce financial authority. For design rationale, quality requirements, PRD traceability and delivery gates, see [Part 2 — Architecture Decision Records](../Architecture-Decisions/architecture-decision-records.md). Section numbering is continuous across both parts to preserve existing backlog references.
 
-## 1. Summary
+## 1. Executive summary
 
 The platform enables financial operations teams to use specialized AI agents to interpret intent, examine trusted evidence and recommend actions without transferring financial execution authority to a probabilistic model.
 
@@ -139,7 +139,7 @@ sequenceDiagram
         W->>C: Versioned structured proposal
         C->>C: Evaluate identity, policy, limits and evidence
         alt DENY
-            C-->>O: Denial with reason; no execution
+            C-->>O: Denial with reason - no execution
         else REVIEW
             C-->>H: Exact proposal and policy result
             H->>C: Approve or decline
@@ -150,7 +150,7 @@ sequenceDiagram
                 E->>C: Revalidate policy, approval and pause
                 E->>L: Reserve funds and applicable limits
                 alt Mandatory check or reservation fails
-                    E-->>O: Blocked; no payment submission
+                    E-->>O: Blocked - no payment submission
                 else Final gate passes
                     E->>E: Consume authorization and persist instruction
                     E->>P: Submit with stable instruction ID
@@ -160,7 +160,7 @@ sequenceDiagram
                         R->>L: Reconcile and post or release via adapter
                         R-->>O: Reconciled status or exception
                     else Timeout or uncertain outcome
-                        E-->>O: UNKNOWN; investigate, not reissue
+                        E-->>O: UNKNOWN - investigate, not reissue
                         R->>P: Query by instruction ID
                     end
                 end
