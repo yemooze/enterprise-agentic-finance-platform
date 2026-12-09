@@ -1,19 +1,48 @@
-# 02-enterprise-architecture
+# 02 — Enterprise Architecture
 
 Documentation and implementation for this workstream.
 
 ## Purpose
 
-Defines the target architecture for an AI-assisted financial operations platform, including the boundaries between agents, governance controls, existing financial infrastructure and the operator experience. The initial design follows a payment recommendation from trusted data through approval, controlled execution and reconciliation.
+This workstream translates business objectives and product requirements into a scalable, secure and governed enterprise architecture for Agentic AI in financial services.
 
-## Product questions
+It defines how AI agents, enterprise data, governance mechanisms, financial execution services and existing financial infrastructure interact to support intelligent decision-making while preserving financial integrity and human accountability.
 
-- Which components own decisions, data and execution, and which interfaces connect them?
-- Where must the architecture separate probabilistic AI reasoning from deterministic financial controls?
-- What happens when a dependency fails, data becomes stale or an authorization expires?
+## Architecture Objectives
 
-## Contents
+- Establish clear component responsibilities and system boundaries.
+- Separate AI reasoning from financial execution authority.
+- Define agent orchestration, data flows and integration contracts.
+- Establish security and trust boundaries.
+- Document architectural decisions, alternatives and trade-offs.
+- Maintain traceability between product requirements and system design.
 
-- System context, logical architecture and trust boundaries.
-- End-to-end proposal-to-settlement sequence and service ownership model.
-- Architecture decision records, integration assumptions and trade-offs.
+## Architecture Deliverables
+
+### System Context
+
+[System Architecture Specification](System-context/system-architecture-specification.md)
+
+Defines the logical system architecture, component responsibilities, agent orchestration, data flows, trust boundaries, API interactions and financial execution lifecycle.
+
+### Architecture Decisions
+
+[Architecture Decision Records](Architecture-Decisions/architecture-decision-records.md)
+
+Documents architectural decisions, design rationale, alternatives, trade-offs, non-functional requirements, validation gates and requirements traceability.
+
+## Related Workstreams
+
+- [01 — Product Management](../01-product-management/)
+- [03 — Data and Integration](../03-data-and-integration/)
+- [04 — Agentic AI Layer](../04-agentic-ai-layer/)
+- [05 — AI Control Plane](../05-ai-control-plane/)
+- [06 — Enterprise Execution](../06-enterprise-execution/)
+- [07 — AI and Model Layer](../07-ai-and-model-layer/)
+- [08 — Security and Compliance](../08-security-and-compliance/)
+
+## Status
+
+Phase 0 — Enterprise Architecture Design
+
+Proposed reference architecture. Implementation and validation are tracked through subsequent delivery milestones.

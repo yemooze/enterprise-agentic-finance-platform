@@ -52,4 +52,4 @@ Targets are hypotheses, not measured outcomes. Establish baselines and report ob
 
 **Delivery gate:** Complete Phase 0 specifications and control design; demonstrate the sandbox workflow; validate normal and adverse cases; report results and limitations. Production deployment would require institution-specific security, regulatory, model risk and operational approval.
 
-**Companion specification:** [Lean PRD — Agent-assisted payment routing](../Requirements/lean-prd-agent-assisted-payments.md)
+**Companion specification:** [Lean PRD — Agent-assisted payment routing](../Requirements/prd-agent-assisted-payments.md)

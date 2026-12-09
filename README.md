@@ -88,6 +88,4 @@ This project is an independent reference architecture and progressive proof of c
 
 ## Author
 
-**Yemisi O. Alabi, MSc, PMP**
-
-Enterprise AI Product Architecture | AI Strategy & Transformation | Agentic AI | Financial Infrastructure | AI Governance | Technical Program Management
+**Yemisi Alabi**
